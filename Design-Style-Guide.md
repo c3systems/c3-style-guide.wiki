@@ -4,3 +4,6 @@
     ```
 - Text color
    - `#222222`
+
+- Link color
+   - `#4bb9c5`
