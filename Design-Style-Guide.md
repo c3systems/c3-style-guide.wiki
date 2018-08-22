@@ -1,4 +1,4 @@
-- web font stack
+- Web font stack
   - ```
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     ```
