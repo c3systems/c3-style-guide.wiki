@@ -6,4 +6,12 @@
    - `#222222`
 
 - Link color
-   - `#4bb9c5`
+   - `#3e919a`
+
+- Link color hover
+   - `#4eabb5`
+
+- Link transition:
+   -  ```
+      transition: all 0.2s ease-out;
+      ```
