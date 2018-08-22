@@ -1,3 +1,5 @@
-Welcome to the c3-style-guide wiki!
+Welcome to the C3 style guide wiki!
 
-Click on a link to get started →
+Contents
+
+- [Design Style Guide](https://github.com/c3systems/c3-style-guide/wiki/Design-Style-Guide)
