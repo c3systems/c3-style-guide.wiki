@@ -1,6 +1,6 @@
 - Web font stack
   - ```
-    font-family: "Myriad Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-family: "Myriad Pro", "Myriad", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     ```
 - Text color
    - `#222222`
